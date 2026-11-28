@@ -1,4 +1,4 @@
-# Retail & Procurement Intelligence Platform
+# RAPID — Planogram, Retail & Procurement Intelligence Platform
 
 **Version 5.9.78 · Python / Streamlit · Portfolio project**
 
