@@ -1,0 +1,4 @@
+# Optional: SQL reporting views. Install the matching ODBC system driver as well.
+-r requirements.txt
+SQLAlchemy>=2.0,<3
+pyodbc>=5.0,<6

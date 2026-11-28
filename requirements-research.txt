@@ -1,0 +1,6 @@
+# Optional: supplier website discovery and source inspection.
+-r requirements.txt
+ddgs>=9.0
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+pycountry>=24.6

@@ -1,0 +1,9 @@
+# Core local Streamlit application dependencies
+streamlit>=1.45,<2
+pandas>=2.0,<3
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+openpyxl>=3.1,<4
+XlsxWriter>=3.1,<4
+plotly>=5.20,<7
+statsmodels>=0.14,<1
